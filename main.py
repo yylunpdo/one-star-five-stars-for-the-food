@@ -13,8 +13,8 @@ import os
 
 SENTENCE = (
     "One star: gravity is a scam, the weather changes its mind hourly, "
-    "and your species queues politely for misery \u2014 but the street "
-    "noodles alone were worth the nine-light-year trip."
+    "and your species queues politely for misery \u2014 but one bowl of "
+    "street noodles alone justified the nine-light-year trip."
 )
 
 MAX_CHARS = 200
@@ -22,6 +22,8 @@ MAX_CHARS = 200
 
 def validate(sentence):
     """The bounty requires exactly one sentence of at most 200 chars."""
+    if sentence != sentence.strip() or "\n" in sentence:
+        raise ValueError("sentence must be a single line with no stray whitespace")
     if len(sentence) > MAX_CHARS:
         raise ValueError(
             "sentence is %d chars, over the %d-char limit"

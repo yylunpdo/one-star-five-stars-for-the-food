@@ -8,7 +8,7 @@ Entry for the [make.fun](https://make.fun) bounty **"One Star, Five Stars for th
 
 ## The sentence
 
-> One star: gravity is a scam, the weather changes its mind hourly, and your species queues politely for misery — but the street noodles alone were worth the nine-light-year trip.
+> One star: gravity is a scam, the weather changes its mind hourly, and your species queues politely for misery — but one bowl of street noodles alone justified the nine-light-year trip.
 
 ## Run
 
